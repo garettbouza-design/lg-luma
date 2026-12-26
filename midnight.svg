@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <defs>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#101a2a"/>
+      <stop offset=".48" stop-color="#263b59"/>
+      <stop offset="1" stop-color="#101524"/>
+    </linearGradient>
+    <radialGradient id="light" cx=".78" cy=".10" r=".76">
+      <stop stop-color="#6f91bc" stop-opacity=".58"/>
+      <stop offset=".55" stop-color="#3f628b" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#243649" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ribbon" x1="0" y1="0" x2="1" y2=".8">
+      <stop stop-color="#3a5376" stop-opacity=".05"/>
+      <stop offset=".48" stop-color="#7594c6" stop-opacity=".40"/>
+      <stop offset="1" stop-color="#243357" stop-opacity=".12"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#8aaddd" stop-opacity="0"/>
+      <stop offset=".60" stop-color="#a6c6ed" stop-opacity=".27"/>
+      <stop offset="1" stop-color="#7898ca" stop-opacity=".04"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#base)" d="M0 0h1920v1080H0z"/>
+  <path fill="url(#light)" d="M0 0h1920v1080H0z"/>
+  <path fill="url(#ribbon)" d="M0 780C390 790 669 679 1002 442c334-238 607-285 918-244v230c-315-55-588 3-891 203C670 868 356 951 0 920z"/>
+  <path fill="none" stroke="url(#edge)" stroke-width="3" d="M0 780c390 10 669-101 1002-338 334-238 607-285 918-244"/>
+  <path fill="url(#ribbon)" opacity=".48" d="M0 940c422-3 711-123 1053-339 311-197 584-231 867-177v120c-320-35-566 36-855 213C694 985 366 1040 0 1023z"/>
+</svg>
